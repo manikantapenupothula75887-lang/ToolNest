@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ToolNest - Free PDF & Image Tools</title>
+    <meta name="description" content="Free, fast, and secure PDF and Image tools. Process your files entirely in your browser without uploading to any server." />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="ToolNest - Free PDF & Image Tools" />
+    <meta property="og:description" content="Free, fast, and secure PDF and Image tools. Process your files entirely in your browser without uploading to any server." />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="ToolNest - Free PDF & Image Tools" />
+    <meta property="twitter:description" content="Free, fast, and secure PDF and Image tools. Process your files entirely in your browser without uploading to any server." />
+    
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#2563eb" />
+    
+    <!-- Initial dark mode script to prevent flashing -->
+    <script>
+      if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark')
+      } else {
+        document.documentElement.classList.remove('dark')
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
